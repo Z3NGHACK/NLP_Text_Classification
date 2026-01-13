@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Large data files
+IMDB*.csv
+*.csv.gz
+*.zip
+*.tar
+*.tar.gz
+
+# Generated review/word files
+positive-reviews.txt
+negative-reviews.txt
+positive-words.txt
+negative-words.txt
+
+# Output images & visualizations
+*.png
+*.jpg
+*.jpeg
+*.gif
+model_comparison.png
+image.png
+
+# Jupyter / experiment leftovers
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Optional: logs & temporary files
+*.log
+temp/
+tmp/
