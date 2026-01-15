@@ -18,7 +18,7 @@ IMDB*.csv
 *.zip
 *.tar
 *.tar.gz
-
+challenge_data.txt
 # Generated review/word files
 positive-reviews.txt
 negative-reviews.txt
